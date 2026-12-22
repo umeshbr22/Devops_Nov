@@ -68,7 +68,7 @@
       <h1>Sample Web Application</h1>
 
       <p>
-        A clean and simple Java-based web application deployed on
+        A clean and simple Java-based web application is deployed on
         <strong>Apache Tomcat</strong> using webhooks and Jenkins
       </p>
 
