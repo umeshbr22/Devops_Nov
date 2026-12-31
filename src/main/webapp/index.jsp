@@ -83,7 +83,7 @@
       </div>
 
       <footer>
-        © 2026 Sample Web App | DevOps Practice Project | 31 DECEMBER 2026 
+        © 2026 Sample Web App | DevOps Practice Project | 31 DEC 2026 
       </footer>
     </div>
   </body>
